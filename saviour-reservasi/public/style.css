@@ -340,6 +340,14 @@ details.faq p{margin:0 0 18px;color:var(--redup);max-width:70ch}
 @media(max-width:860px){
   .fitur-grid,.alur{grid-template-columns:repeat(2,1fr);gap:12px}
   .galeri{grid-template-columns:repeat(2,1fr);gap:12px}
+  .ulasan-google{margin-top:32px}
+  .ulasan-header{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:16px}
+  .ulasan-rating{flex-wrap:wrap;font-size:.78rem}
+  .ulasan-grid{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin}
+  .ulasan-card{flex:0 0 min(84%,320px);min-height:0;padding:18px;border-radius:12px;scroll-snap-align:start}
+  .ulasan-card p{margin:12px 0 16px;font-size:.9rem;line-height:1.55}
+  .ulasan-aksi{align-items:flex-start;flex-direction:column;gap:10px}
+  .ulasan-aksi .btn{width:100%}
   .agenda-item{grid-template-columns:52px 1fr}
   .agenda-item .badge{grid-column:2;justify-self:start}
   .pl .pilih{width:auto}
